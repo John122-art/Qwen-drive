@@ -1,0 +1,949 @@
+{
+  "files": [
+    {
+      "path": "Qwen-Drive-1.0-main/LICENSE",
+      "size": 11360,
+      "sha256": "b69e73ac825394281fcf0de95d3caf73aa77ee4788351905082e632c8dc78ab2"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/README.md",
+      "size": 11318,
+      "sha256": "6f013f56d4f9e6dd11576dadfa255515b4ef4f36b61bc3c639499875be1ebd92"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/assets/intro.png",
+      "size": 983596,
+      "sha256": "2e09dce1266aac86ed85bcb072dce72e5118ee2951e54dbd330e35eb725a592b"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/assets/logo.png",
+      "size": 35572,
+      "sha256": "dced19c1aebb227f094f1458d4980e6b75854fad6b933f1cf17f91aae5f9f2a2"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/assets/overview.png",
+      "size": 3198271,
+      "sha256": "0fb61aa9d739ef960ff62ad5f88b5071e2a9168fb0271dde0fde4c5d92667d44"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/assets/perception.png",
+      "size": 5679889,
+      "sha256": "56eb16bc9c48da2acfede2605da27520be013bc8368a97d0290c3ca6a0ddae6d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/assets/planning.png",
+      "size": 8122708,
+      "sha256": "80aeeb5baaaaf01b787b72084d99e0d4b04b063cf95bf8b0162630d6041844de"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_0.jpg",
+      "size": 393098,
+      "sha256": "7a2738de243d9276c39021f16820bd9dbaa37b644010a5ffe7a2aec2672f966f"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_1.jpg",
+      "size": 393050,
+      "sha256": "3849e3d5195e835110812ecc24431b0d76548c14de004945db6de022ca9c2022"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_10.jpg",
+      "size": 397003,
+      "sha256": "659cecfd8593f489142b275ec5aa6380e6688321965e66ba2c918c7e24dd68ad"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_11.jpg",
+      "size": 397766,
+      "sha256": "bfbeee3affa1c50dfa6421dfa04e5f975eba9375eb89b99b8cc036fe299225df"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_2.jpg",
+      "size": 393197,
+      "sha256": "c0aa25f4dfd3ff70d101f4af2ed7cae469a41c2a82090d85450342d53be7575a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_3.jpg",
+      "size": 402207,
+      "sha256": "569505bba56323740eca554038c77d293645d7679e078854da6a38a518ddb46b"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_4.jpg",
+      "size": 403095,
+      "sha256": "f71021d8f5369349c34e087916281e13286367fd10101ec0941d6a9002f9b1b9"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_5.jpg",
+      "size": 402967,
+      "sha256": "fa89a773ab3a3400832dec0e782e9413895d11d0f92ffd5eb74dd151a945146a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_6.jpg",
+      "size": 403351,
+      "sha256": "b90166787afa5b2eb8f476c0b47dfc95d3f0c126f7671492152f9f6cb4b61e22"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_7.jpg",
+      "size": 403359,
+      "sha256": "4a3605afa016459e31e1c7022ded99af4e6271ee7feef40e8ba465fefa4bae43"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_8.jpg",
+      "size": 396468,
+      "sha256": "2873531049312e52114556a928c6f8e0d48d32cb336824d7d024041ad3560def"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene0_9.jpg",
+      "size": 396848,
+      "sha256": "c06f0d9b0641d19804199024e7b9ee9fc87e75151b29b106e5719eef07b1e87d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_0.jpg",
+      "size": 264811,
+      "sha256": "5a9c5ec5f02a477093918998f076394236d052a6eb19a321d08dbe2961842437"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_1.jpg",
+      "size": 264900,
+      "sha256": "6e962c88510b93f4cc67afa6155480e0ab5b96154088b00add05a649c637aa15"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_10.jpg",
+      "size": 204896,
+      "sha256": "e0386b16589e855f7464c2fd31bc191c541489a9be64690394fad0c08c587753"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_11.jpg",
+      "size": 206567,
+      "sha256": "985ba304b4bcb7af7aff154a5012095ae18dfc7f379e5a6934389d67cbaeb4b4"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_2.jpg",
+      "size": 263128,
+      "sha256": "7232a08c9c59d74758a25ca5e32519ee263a3c9fd74e730c03cb626306d0757a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_3.jpg",
+      "size": 262249,
+      "sha256": "ea1a52ea6bbde45ce5367cb258195519e6386353c928adc2d54860d94aa8a18c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_4.jpg",
+      "size": 198133,
+      "sha256": "ec747e0d82b52bbd1854006b0db5c3d8acc1d50cc57b0dbe5e6697e50dd10812"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_5.jpg",
+      "size": 198918,
+      "sha256": "db669e46382b917b8603709c44a835125a35393241d602757af5a10634415aee"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_6.jpg",
+      "size": 199223,
+      "sha256": "3d9b3945b37a536a73e2bbac6ed0196c8a3ca2b2bd24192144143e62721d75c8"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_7.jpg",
+      "size": 197364,
+      "sha256": "9af50d5efb6cf242072f3c0ef254b91d3b279d249a3bd1e93390dcecb47ca7dc"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_8.jpg",
+      "size": 203232,
+      "sha256": "9c2dbe291ac577e91e18492668306a78d06323b5c43b2698b89900d7c86b7ffb"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene1_9.jpg",
+      "size": 207034,
+      "sha256": "8e45215b5ab029fb0ab23d15a1a0c7eecfaa86416e7255584ea5a438ff0e6773"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_0.jpg",
+      "size": 207250,
+      "sha256": "b7655731f86322612523c0ce9d152df68ff4ad32015e85899b5ede268fad4432"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_1.jpg",
+      "size": 220595,
+      "sha256": "dec5dba1e871fd08b0bd2434a96dc5c02a25e504688ca5d2d4b3e65a455eee17"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_10.jpg",
+      "size": 428987,
+      "sha256": "4e456221396ffe8eee00fac90c0719904583d5022c9955d126dd4451581d8e7c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_11.jpg",
+      "size": 443869,
+      "sha256": "1aad7430bd683ae219e1c618256c485251751fba3b7d4a8b92ee2f571fe8c7ec"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_2.jpg",
+      "size": 227868,
+      "sha256": "e541f3ca9ce050590eeeb756dbeecbc35739c3fe49acde6fe853c126ff3b1cd7"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_3.jpg",
+      "size": 243656,
+      "sha256": "991d573f0e7f4dd843710125f8bf12337b96b2d64ff3364206e2c503423a2408"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_4.jpg",
+      "size": 225399,
+      "sha256": "337cd1f6f74bd561f545b1cb84fd42473d14aff5070590066f9c28c62d954468"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_5.jpg",
+      "size": 231205,
+      "sha256": "8ab45f71a6ea28a4d35b9728a6c46f9961f7569b3588bc9ebd0b3d1e381c891b"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_6.jpg",
+      "size": 247930,
+      "sha256": "9d03216a69b6e2ac256767c25e8f4521ab8ddff2ba88a46433a21255fdf7e67e"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_7.jpg",
+      "size": 258185,
+      "sha256": "db7e1b0c4977669879ce9938d14c5211391b6a8b36513f3389c9ebb448ca1faf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_8.jpg",
+      "size": 405412,
+      "sha256": "c721ba09bdcd42149f48870f7cddf9d792016cb7f257489f235ab871928732f0"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene2_9.jpg",
+      "size": 403778,
+      "sha256": "6d074327c3043a62137a7dda58907536d4c6b25a617996b72ae5aab226078015"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_0.jpg",
+      "size": 333042,
+      "sha256": "fd36f66942bbfa5c77b9d1707462c9fd6d662dc02fda8c5c477998b85405a68a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_1.jpg",
+      "size": 314033,
+      "sha256": "e34ec3980b3eb10a11ef73e7513f45724a53b9bec7e0bbcea3dd979dc7158eaf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_10.jpg",
+      "size": 572302,
+      "sha256": "7425d22b5360a6a1857ae1365921eba39b83d408c40bdfe7f37e07f986a12be7"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_11.jpg",
+      "size": 467997,
+      "sha256": "13c85b68c07cbd701ad80ae60bcc723fd2d55a0f4f348b5596e02983331f47be"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_2.jpg",
+      "size": 289111,
+      "sha256": "a9cfd7b51f5edd91d5385001d8e9947a4eb04cbbe97b33e4461439e39c0b8c66"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_3.jpg",
+      "size": 281854,
+      "sha256": "822393184f07a97189c1d38783a30adeaa5e29b307062bac3c048aa2ccdb6d70"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_4.jpg",
+      "size": 266394,
+      "sha256": "3d2773f12459db616ac5f7356ef91c743c40057a4c4b2e767f4a850929385a69"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_5.jpg",
+      "size": 280900,
+      "sha256": "745083a45df1b4f4f00cedf8802e515fbb98c672656b14799756a4a884b724f5"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_6.jpg",
+      "size": 290054,
+      "sha256": "1d0fef9556f2101910d5a1d7174f24b960057095988a8412273200b7ea5d4fa7"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_7.jpg",
+      "size": 289090,
+      "sha256": "952da851fb7c9e22384a5a181ff07d24a4d1f27f6ff795318ca1d2b070507143"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_8.jpg",
+      "size": 462538,
+      "sha256": "ae39c857f20a7c45bd08ad3fa8ca6a3c96f50a8db04e62f8bcf59f4412a3ba0c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames/scene3_9.jpg",
+      "size": 539284,
+      "sha256": "85ec4ebd9b552ae78077669b0c1e4b21bd4a552e52605ba13771e8244ad3f047"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/frames.parquet",
+      "size": 15385661,
+      "sha256": "348d2af1230630c4f61c65e372f7d60ddd9155c2887090da8085d9d2030ca4fa"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/calib.npz",
+      "size": 2556,
+      "sha256": "3c1a6269fcbd5f4542b79e362d9eca6097a841f4288e3527e6beb5435e5a4ecc"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/frame.json",
+      "size": 896,
+      "sha256": "691da2c212f9c79479daa137c5186dacc209cd9a34f38266cfc4418c8fc913cf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/gt.npz",
+      "size": 721116,
+      "sha256": "3f807e42f3f091db80deab670ec4b7ea1d812f383d6b86bd6eaf3915d3f4309d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_B0.jpg",
+      "size": 198754,
+      "sha256": "ba70bf64bc06e0156f0dccf6866cd1083159c9f67dda7190055e46fc42a721c0"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_F0.jpg",
+      "size": 206027,
+      "sha256": "6b8286ec035fb73102ad34da9828f2cfa423b719cc0eae46fe85268b6b938a1f"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_L0.jpg",
+      "size": 223566,
+      "sha256": "66777b042c38ca315c201c97b664d32c0816ed0b7b4a55940812ff3d0700e8bc"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_L1.jpg",
+      "size": 261437,
+      "sha256": "9c1b95019ee70a9648c31e5fc35e0cac043df202fcb18442fa15e29b45222a9a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_L2.jpg",
+      "size": 235878,
+      "sha256": "f088f0c82ff1e038084b0d56651cf79d3f8d75df50767b002435a6fbe67d88d2"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_R0.jpg",
+      "size": 271833,
+      "sha256": "2865b83e9fdea8248fa566534a9709ed583cd9db67baf843c144cbd895a126ab"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_R1.jpg",
+      "size": 387018,
+      "sha256": "35f9a3247427a3836987b6385fe91133c2598d44c42ac17b2cfbee90621aa24e"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/images/CAM_R2.jpg",
+      "size": 258773,
+      "sha256": "ba7530692d72bc62b8eef3a94ad0e7a48d5bfb2400f7e341878a98a61d75ded0"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/4d0d1ccbb1035a90/lidar.npy",
+      "size": 1130516,
+      "sha256": "656509840c43ae2f698a1266c8dca1490cb512b832f22d06382dbcfd4df9a8c3"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/calib.npz",
+      "size": 2556,
+      "sha256": "c646623e3cb9626df5abcf7f50e5d04b4842e05579a93c61948da8de5f252262"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/frame.json",
+      "size": 896,
+      "sha256": "691da2c212f9c79479daa137c5186dacc209cd9a34f38266cfc4418c8fc913cf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/gt.npz",
+      "size": 721380,
+      "sha256": "c946f5049fc376b0d93132a61746c0c7d692f1a738ab73f6e951c78dbb41c31f"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_B0.jpg",
+      "size": 207299,
+      "sha256": "b3c7a71669a09dbeb3b4d9bd1623a54069dff5ce1bf1af1a188d6b67a19adf0c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_F0.jpg",
+      "size": 193529,
+      "sha256": "8c5ce92525d459c50f7797d5fe0fecef4817793bc75fc30b321c914dfde0c400"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_L0.jpg",
+      "size": 223185,
+      "sha256": "5ec13a8f5d87ff7dd7dde75c99a878dc4a230420215a23e543dbe16e1dff8dcd"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_L1.jpg",
+      "size": 294821,
+      "sha256": "0e3577fb2499fa74311d2ece74d0dd8393abb0b0188538a64df28b75da996713"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_L2.jpg",
+      "size": 245548,
+      "sha256": "c1953040b81c1e8a1ec686dbf694f14864edc0023ae8a7e7cb23dbfbbd0e17d6"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_R0.jpg",
+      "size": 189899,
+      "sha256": "3e44385e477f2655f6f05a82e7b1ad47097ec64b82c4e50d13e0275d7982f07a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_R1.jpg",
+      "size": 232841,
+      "sha256": "192a84d7901c6cfbcfb0f2c0c5fcd658c3089cb40da58cb2214ab5ca7a785c10"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/images/CAM_R2.jpg",
+      "size": 235723,
+      "sha256": "7ce61c75278bca93b1206e744dabb1d93b01b846216887a0af24a1387517102e"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/6e1c5b330852568d/lidar.npy",
+      "size": 996464,
+      "sha256": "9e798b8770c0f10020d99d6a423cbc8f07e10a6f07bdcab20cd1d4e1174ed1d7"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/calib.npz",
+      "size": 2556,
+      "sha256": "f46f1a3c76355bb365e61f386a047e1ee5b0f3f4b05dd54b8ebf5f362d4cef89"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/frame.json",
+      "size": 896,
+      "sha256": "691da2c212f9c79479daa137c5186dacc209cd9a34f38266cfc4418c8fc913cf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/gt.npz",
+      "size": 721204,
+      "sha256": "16423d7bbd41aa4ce3c71243cc7ed63db56e6ad31fc85e94d7fdcc38d136c0a4"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_B0.jpg",
+      "size": 288354,
+      "sha256": "6068dbf5b631e9cb7c1cf2e00f3e2f02b5de18b498ec3c88df194d895240a31c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_F0.jpg",
+      "size": 180027,
+      "sha256": "ab53ba5e9840f8f3cfc696f22d33fdfb6fa116579beab359e4c71fae94c459d6"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_L0.jpg",
+      "size": 202333,
+      "sha256": "3d640a0c1f56716709c848afd0c63128f91d07ca758c624a964ae7d707cb9daf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_L1.jpg",
+      "size": 230381,
+      "sha256": "5049188612df0ec6b502abfcf98dab5f32fbf09241b5c9a38c48069e4edfee5c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_L2.jpg",
+      "size": 264959,
+      "sha256": "3a3e9deeb505bc6ec58d99c6aecd690253d2332a8ab7ec3c2e533c8b083e985d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_R0.jpg",
+      "size": 158198,
+      "sha256": "8360d7d96f106943e43c277824977c613afd282d808e80b0e66c15e07b0b0823"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_R1.jpg",
+      "size": 209950,
+      "sha256": "6d787f95b10ab761cb3a5ec26e771d03b75b81dd7c23c552730dc8d9a4c0c338"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/images/CAM_R2.jpg",
+      "size": 243788,
+      "sha256": "7b775ba1c10c6002f751897c41d11c7639532950ddbf170f737a670d8fe2c2b4"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/7124051adb6d5d5d/lidar.npy",
+      "size": 710948,
+      "sha256": "152a3c905ab214933b4c9c8b379a8970aacc2102e5e002491e8e0061d2386258"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/calib.npz",
+      "size": 2220,
+      "sha256": "5be7301c989fa94fd3b330ef59fed9a0872dd82360cfd352a4e37fca33da2034"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/frame.json",
+      "size": 771,
+      "sha256": "c5f349ef0f9efaea900a72e534996c2906c0bc2e593279ec38bae25edc0e21b9"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/gt.npz",
+      "size": 722348,
+      "sha256": "12bd78f3f6b83373d93f281b8e2bc553399838e9fee22349cc0c51b8de5f70ef"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/images/CAM_BACK.jpg",
+      "size": 130186,
+      "sha256": "3e9fcd1e7173f1387227b8011899d8a7f1e43f9e736c2208db812d60c69f2d85"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/images/CAM_BACK_LEFT.jpg",
+      "size": 138555,
+      "sha256": "8b9a4783616657086f8f490478d60cce9fa22fda99a59a7a3e15bd781c83dcb7"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/images/CAM_BACK_RIGHT.jpg",
+      "size": 169699,
+      "sha256": "ee7aecc3afa7338a227fbae122ad80e33400dfd16b57aa29365e1ff936c12307"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/images/CAM_FRONT.jpg",
+      "size": 135955,
+      "sha256": "ccdbbacdf869888e5838f5124dc5607bca4d754cbd1f2f57ef7e2b621124f5b7"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/images/CAM_FRONT_LEFT.jpg",
+      "size": 148598,
+      "sha256": "a08643db285bb7d09610a634cb258cb21ee56db780299296d6eaf3b192be7cad"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/images/CAM_FRONT_RIGHT.jpg",
+      "size": 165995,
+      "sha256": "44b1abfd6cf5aa405bcac453f774f492300c9e3a70c20939f61e68bbea490bf5"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/90162f90eceb4ada9e595bc1adb71b5f/lidar.npy",
+      "size": 413984,
+      "sha256": "959800cb2aea9bf116e7107295c4c93355e13dd5c2a037fdb67d812761739337"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/calib.npz",
+      "size": 2556,
+      "sha256": "6f74f3515862e8233a47f369cc0070f84d7031d36e778b915d1403ebfdc55a3d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/frame.json",
+      "size": 896,
+      "sha256": "691da2c212f9c79479daa137c5186dacc209cd9a34f38266cfc4418c8fc913cf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/gt.npz",
+      "size": 722744,
+      "sha256": "b2dd45de935ce85d56f3d9676da5c7817ddc624083a16e8d3f8e285aba8bcf23"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_B0.jpg",
+      "size": 173411,
+      "sha256": "5b61f3d863ce10c1cb744165a3633fd930ea3d783f23ff2154aac936aee4e41c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_F0.jpg",
+      "size": 169821,
+      "sha256": "a986c5e8dac7d5294d4b394de070fe3d0ef4a253b275ff7a85cb3a45ee845a19"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_L0.jpg",
+      "size": 196631,
+      "sha256": "1d0af9b208cc1b2f04d99f1b7ab721d9bca6da85ea36d588f21cfcdcc159bef7"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_L1.jpg",
+      "size": 236530,
+      "sha256": "ddb2a738bc26df5dd861793d4c3bba009a52f422587063d5a4cef8d849cdeea3"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_L2.jpg",
+      "size": 193649,
+      "sha256": "dee39c410b741063d074ebd8fd9137d03c73a53fb48969b92a75841507eb5dc1"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_R0.jpg",
+      "size": 208702,
+      "sha256": "a61c962db92a1df0920e379a1bfa1267aa80e436099e49ae0024c39aaf4ab5b3"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_R1.jpg",
+      "size": 277527,
+      "sha256": "ea81d5454fa4e0543885c7e415820c4c31894696b354b7d3be9beba6e828ffbd"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/images/CAM_R2.jpg",
+      "size": 219258,
+      "sha256": "4418c43ee7c2a2fd916d4ef7c6a4b53c1e8da38e2afffa647678fbccf53eff18"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/957810c6e4ff5648/lidar.npy",
+      "size": 972356,
+      "sha256": "96386d0ccc8d3c070018d4e5946fe7886ee01cd08e90af9ed597b741ae323050"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/calib.npz",
+      "size": 2220,
+      "sha256": "f29a37a67937a299a73d3730e1fb3b859e805de523b8fe2f5f943c52a11ce9bd"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/frame.json",
+      "size": 771,
+      "sha256": "c5f349ef0f9efaea900a72e534996c2906c0bc2e593279ec38bae25edc0e21b9"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/gt.npz",
+      "size": 722436,
+      "sha256": "b626737c9caea8af113e34df7c22e75fcbb335974978462555ffffe628966e2e"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/images/CAM_BACK.jpg",
+      "size": 128232,
+      "sha256": "31f43c219fed1f41350dc9f85a13060ead7eee4f8f50b5b14b58cac0c4aa66d0"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/images/CAM_BACK_LEFT.jpg",
+      "size": 123528,
+      "sha256": "842a49cd9fdf610eb5bc3aafdfdfd2b6cba4af059fdb678ee5723beecf0ff079"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/images/CAM_BACK_RIGHT.jpg",
+      "size": 123606,
+      "sha256": "9519b5162c0da8ce371d63eb321eaa619e38e019f082e2641be26ba09da31c50"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/images/CAM_FRONT.jpg",
+      "size": 130301,
+      "sha256": "f7e618efdec3e473e11dfb7b5c57bd8cbf716a7f27c5a5085fd6e1a5d17a003e"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/images/CAM_FRONT_LEFT.jpg",
+      "size": 143099,
+      "sha256": "e0250034df2da0a5e273c65ffe3fa62775cbc2df6e0f7106019ed1854d264caf"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/images/CAM_FRONT_RIGHT.jpg",
+      "size": 126050,
+      "sha256": "2e368b9c8873bc4573c84ed8fec4a6807f577dad10afa063bc8eacd860c21321"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/perception/f41862469f33424eb660258e9392c4f4/lidar.npy",
+      "size": 413180,
+      "sha256": "38d6e844a9336dae2bd07f2f82c1f26b8abde0f82f5dd19a75ff487e892ae439"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/data/demo/planning_scenes.jsonl",
+      "size": 94565,
+      "sha256": "7fb97d3f352e5844139c1a562557f3e353d8b7d6945ba1f88fe483af3129dc42"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/docs/cookbook.md",
+      "size": 7831,
+      "sha256": "af1a4331c849b0133d1a31bcfedfc9f1d945345d951d4780def2bf0378c79e4d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/docs/data.md",
+      "size": 10065,
+      "sha256": "ff2a42e033e7680527b2bcd53f33c16076ee83c8cc34db7bf3efe25675fd9e4c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/docs/evaluation.md",
+      "size": 7640,
+      "sha256": "be71f1e47718c79a5f35c6bfd5488a6c6b2d09598fc9d5beeeec7d220846d08c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/docs/model.md",
+      "size": 6345,
+      "sha256": "287963a90308b801b24b5c4e7ad64f0bf2067af41a187918e3b25d56b58d5eb3"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/docs/perception.md",
+      "size": 5390,
+      "sha256": "5ce2a77be32be46fa1aa11b399ca81d821e5996db41e89956be121d33088b823"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/pyproject.toml",
+      "size": 824,
+      "sha256": "a7fd9c6cd85507ab63c86852482f42e146aacf86ffbd305c11d82205dbf07b76"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/requirements.txt",
+      "size": 459,
+      "sha256": "4554b074cd090ada2a49a82fabc9344a9cfdfca3c86a5fc133e25188a119651a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/demo.py",
+      "size": 4315,
+      "sha256": "99dd7bde6dfce660f993446f783bfe687779328e775fbc20d02e555bb4adb96a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/eval_navsim.py",
+      "size": 5752,
+      "sha256": "7ac18b905b980ecbb62a8281c2263c78d42da2824fd448839a2ae99575b7be4b"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/eval_physical_ai.py",
+      "size": 3513,
+      "sha256": "746e0bbe2632babd83528dae8124bab3199537452612b6af400a66a587d22387"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/eval_waymo.py",
+      "size": 5666,
+      "sha256": "a58c919a9b53dbd048876e7734c4e2b49d1b9984f0465080ef50835c1d6e225b"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/interpolate_waymo_trajectory.py",
+      "size": 8119,
+      "sha256": "d164d300df88f480cef7c5fdbe9ad50f4b1ea4a7422c056ce601ca6dbc1e7cfa"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/pack_images.py",
+      "size": 3877,
+      "sha256": "4e825a54fb12bcf0ec0fa99b614f62fac130a6f6a33cb4a4dbadc68699681985"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/run_perception.py",
+      "size": 2716,
+      "sha256": "0fbf73a7a5be9d4c08a2e3010ef42deceae0e621968301ad1235f229adc22387"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/run_planning.py",
+      "size": 10810,
+      "sha256": "3e0a4185dd9c42c6365f65dacffc0bc0a5cbefdef68224dbd69ddc4f89bf14a8"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/run_vqa.py",
+      "size": 2662,
+      "sha256": "5f61ca0bf560f3119d87dfe568973b7eb8c5d11ed7f91560bcae637557052285"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/scripts/visualize_perception.py",
+      "size": 1931,
+      "sha256": "098c118eda1b8392a727fb5b2ff783569367749a030d8e3f202b182e26721c00"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/__init__.py",
+      "size": 1707,
+      "sha256": "a652d3c63ed876d27245cad0ad07ec25d060f5c8d59b37de6764d0625ee15d9a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/benchmarks.py",
+      "size": 6936,
+      "sha256": "f4b0deb629ea32f768b0365f5b2000b4f1663ef1a56cc782bb62dc8e8d2f1990"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/configuration_qwen_drive.py",
+      "size": 6935,
+      "sha256": "106ab3cd0eec8adac209321df36f13ab33d1f99f67ecdfc461367cc2f658d961"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/images.py",
+      "size": 2807,
+      "sha256": "006ac155a799935801906e4dc1d73acf5a144130870029ef94d6dea5937f71e6"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/metrics.py",
+      "size": 6607,
+      "sha256": "321fb08f58baebd78e5c6a735073308dd9fb15f60f0a362868a44858bf3f8427"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/modeling_qwen_drive.py",
+      "size": 17790,
+      "sha256": "dd2dc3bad492f9f53030f66495b2159093d5565a040459fa5308ebe8c812a18c"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/planning_expert.py",
+      "size": 18106,
+      "sha256": "2d9330d71d4b7930ffedfdc2d842ece5d83d94d65960e26ea1473c80931c4ce1"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/scene.py",
+      "size": 15549,
+      "sha256": "653519b847f2c1561352752277618a5b3625f24d67434ca0845d2a66c372e8d6"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/trajectory.py",
+      "size": 6174,
+      "sha256": "b62f3c678f5243d2b3339d2caa3581e753a45ae074a82ad23a995ce36f013bd5"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive/visualize.py",
+      "size": 6173,
+      "sha256": "9f7579f5c57c98d4c5e80ffa5a49301de8795f4aaff08bcf420c166fe1346b85"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/__init__.py",
+      "size": 1542,
+      "sha256": "3de00e580e9831edab232aa1b89a300471a2a2469d9cb44d467852dfe4c79d3f"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/attention.py",
+      "size": 14480,
+      "sha256": "57f1af4fd5bb1f0a4d07085ed56a82285bc9a8c38ed54fe3fa19c3d1ad2e76e4"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/bev_encoder.py",
+      "size": 16270,
+      "sha256": "d23a0388913fad409f65be80c19b4a428c65c5fc4cfe0b2a673a0da7d6b90547"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/configuration_perception.py",
+      "size": 4582,
+      "sha256": "362109b808b0c175e3816499efe5b8706a652897c5b0c72adbd01155915957d0"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/dataset.py",
+      "size": 8473,
+      "sha256": "f93d350cb00c07ec31c8dc31e644b989ba83f89141e8a4ed11f5dad9e0c06b6d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/fpn.py",
+      "size": 3225,
+      "sha256": "1ce76070482f5dcea348df08f3eccbb8cedca5b27e36f97fe1c0ca57e03ab766"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/geometry.py",
+      "size": 6243,
+      "sha256": "8b237c957884018cb104b015bc1bda3195af3580a9772c7d30047a18794087d6"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/heads.py",
+      "size": 13617,
+      "sha256": "0ef557e2113bda8b236af81b840719817fee3c5d74ece30f3c02cf7356c9d4e0"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/layers.py",
+      "size": 9294,
+      "sha256": "517eae530f85b58d38d1c02c5ef5f65d12282c61a6a4a74edf39d5685f7dc9bd"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/map_seg.py",
+      "size": 4356,
+      "sha256": "55dacc25d7a606f9e8194deed6a464c7dfd29d6334bf8991e4418b8eccc0da07"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/modeling_perception.py",
+      "size": 11960,
+      "sha256": "7be90735ca1567f962cd2a97569da2891a3771806945aca3d0c74b8aff25eaf4"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/occ_refiner.py",
+      "size": 4064,
+      "sha256": "76cdb66003825638ef306b7446c3b423f6c088f6c133025a4de4bb10c770d6cd"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/ops/__init__.py",
+      "size": 6000,
+      "sha256": "be2dab53da0fc2a6d5d007d41bf396f20d90d88c095cce40263be2f5c06e690a"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/ops/ms_deform_attn_bf16/src/ms_deform_attn_bf16.cpp",
+      "size": 1722,
+      "sha256": "30d6af24db6df09b7c820bc5e0b4175886fd9791a6a1ac9176475f490590b3cb"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/ops/ms_deform_attn_bf16/src/ms_deform_attn_bf16_cuda.cu",
+      "size": 20208,
+      "sha256": "d261de44e36fe38e28d491cbfd57741b8974ee8c92526f7cfac141894b50bb98"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/ops/voxel_pool/src/voxel_pool.cpp",
+      "size": 9255,
+      "sha256": "37096d45b9ef2cac75be4a6576a21a8a8e55bf1edd75cb157fd55c6e60677b4d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/ops/voxel_pool/src/voxel_pool_cuda.cu",
+      "size": 18405,
+      "sha256": "5542ca104c8786165ea6a68128cc653361bb9f11aaa3f739ef384316b60c719d"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/perception_transformer.py",
+      "size": 11669,
+      "sha256": "7de36f5da27615db2cbe59d7872ea1d9ac6314e5e4256e313cc6bb85d8b33f5b"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/view_transform.py",
+      "size": 10718,
+      "sha256": "d0e1a36e63358a79f344603090d11e696d0631505a706117e7ef9fa4a649b397"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main/src/qwen_drive_perception/visualize.py",
+      "size": 17442,
+      "sha256": "b6449d2c25df15a83ea4516b6a3854339b6b810d372f90fbab63d7e5e9c368cb"
+    },
+    {
+      "path": "Qwen-Drive-1.0-main.zip",
+      "size": 62011474,
+      "sha256": "b4573de3cd91061f98a820a86d133fae8df681fd012a811130dfba3b808ab358"
+    },
+    {
+      "path": "checkpoint/DS_Store",
+      "size": 8196,
+      "sha256": "ba352aaa94cae44c52bf3df1ee37853d5605dbff81be9a86e69d762532d290d6"
+    },
+    {
+      "path": "checkpoint/README.md",
+      "size": 44350,
+      "sha256": "18e864bce847ff4c045e137ca26342df1e0c544a959cfdbb28529ab905841725"
+    },
+    {
+      "path": "checkpoint/chat_template.jinja",
+      "size": 7756,
+      "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+    },
+    {
+      "path": "checkpoint/chat_template.json",
+      "size": 5143,
+      "sha256": "539a99faa82b28397b7e8cc3c63473a42905438f07c1692de0c3f46e31202aec"
+    },
+    {
+      "path": "checkpoint/config.json",
+      "size": 6091,
+      "sha256": "91e765ca4a46e63b364b7e79f16bdb2b5d0e271684c566c03ae87d259c2d9ff8"
+    },
+    {
+      "path": "checkpoint/generation_config.json",
+      "size": 244,
+      "sha256": "303aba891d66ab63908a7b3cc9163bcb835fdf8b9f6301c73216f3f1eb3992dd"
+    },
+    {
+      "path": "checkpoint/gitattributes",
+      "size": 1793,
+      "sha256": "db67effd08fddbf66ca31b551dc4cdada09f5d7797d6c72bde5ae8fe3955536a"
+    },
+    {
+      "path": "checkpoint/merges.txt",
+      "size": 3353259,
+      "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d"
+    },
+    {
+      "path": "checkpoint/ms_upload_cache",
+      "size": 3547,
+      "sha256": "c18bd068f4535f4fdeeab93ee6479da4a425ac0915d8d530510dbe51334a462c"
+    },
+    {
+      "path": "checkpoint/perception/config.json",
+      "size": 1454,
+      "sha256": "2a125ff844aa8798dfc1e66779174a31f163d15e453405fdc2f3c8eb3ad27d76"
+    },
+    {
+      "path": "checkpoint/planner-rl/config.json",
+      "size": 913,
+      "sha256": "4dbfc812ac2f4b5e6995220be6330f97f8f1c5827a8d5dbf061c50cf5e66d798"
+    },
+    {
+      "path": "checkpoint/preprocessor_config.json",
+      "size": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    {
+      "path": "checkpoint/tokenizer.json",
+      "size": 12807970,
+      "sha256": "9825446f866dd1d1f6ab843f10af4014c168334d50d977f0afbd3ee304c4856a"
+    },
+    {
+      "path": "checkpoint/tokenizer_config.json",
+      "size": 13815,
+      "sha256": "28ed2feadb6891c10cd943b2b978f05ccca1f8b0093ec4e42809f43c7dc4a1a0"
+    },
+    {
+      "path": "checkpoint/vocab.json",
+      "size": 6722759,
+      "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    }
+  ],
+  "excluded_model_weights": [
+    "checkpoint/model.safetensors",
+    "checkpoint/perception/model.safetensors",
+    "checkpoint/planner-rl/model.safetensors"
+  ]
+}

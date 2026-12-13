@@ -1,0 +1,42 @@
+{
+  "_name_or_path": "",
+  "architectures": null,
+  "chunk_size_feed_forward": 0,
+  "dtype": null,
+  "ego_status_dim": 8,
+  "fourier_max_frequency": 16.0,
+  "fourier_num_features": 16,
+  "head_dim": 256,
+  "hidden_size": 1024,
+  "history_dynamics_dim": 2,
+  "id2label": {
+    "0": "LABEL_0",
+    "1": "LABEL_1"
+  },
+  "intermediate_size": 3584,
+  "is_encoder_decoder": false,
+  "label2id": {
+    "LABEL_0": 0,
+    "LABEL_1": 1
+  },
+  "layers_per_kv": 4,
+  "model_type": "qwen_drive_planning_expert",
+  "mrope_section": [
+    11,
+    11,
+    10
+  ],
+  "nav_command_classes": 3,
+  "num_attention_heads": 16,
+  "num_hidden_layers": 32,
+  "num_key_value_heads": 4,
+  "output_attentions": false,
+  "output_hidden_states": false,
+  "partial_rotary_factor": 0.25,
+  "problem_type": null,
+  "return_dict": true,
+  "rms_norm_eps": 1e-05,
+  "rope_theta": 10000000.0,
+  "time_embed_dim": 128,
+  "time_embed_scale": 1000.0
+}
